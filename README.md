@@ -18,6 +18,7 @@ This portfolio showcases my experience completing simulated IT help desk tickets
 | [Ticket #6](Ticket-006-Display-Orientation/Ticket-006.md) | Screen Displaying Upside Down | Windows Troubleshooting |
 | [Ticket #7](Ticket-007-Contractor-Account-Provisioning/Ticket-007.md) | Contractor Account with Limited, Time-Bound Access | Active Directory / IAM |
 | [Ticket #8](Ticket-008-Workstation-Lock/Ticket-008.md) | Locking a Workstation Without Losing Work (Insider Threat Mitigation) | Sign-in & Security |
+| [Ticket #9](Ticket-009-Slow-Startup-Antivirus-Scan/Ticket-009.md) | Slow Morning Startup Caused by Scheduled Antivirus Scan | Windows Troubleshooting / Performance |
 
 ## My Troubleshooting Approach
 
