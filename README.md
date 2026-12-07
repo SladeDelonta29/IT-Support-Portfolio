@@ -15,6 +15,7 @@ This portfolio showcases my experience completing simulated IT help desk tickets
 | Ticket #3 | Printer Error | Hardware Troubleshooting |
 | Ticket #4 | Blurry Projector Display | Windows Troubleshooting |
 | Ticket #5 | Employee Account Offboarding | Active Directory |
+| [Ticket #6](Ticket-006-Display-Orientation/Ticket-006.md) | Screen Displaying Upside Down | Windows Troubleshooting |
 
 ## My Troubleshooting Approach
 
