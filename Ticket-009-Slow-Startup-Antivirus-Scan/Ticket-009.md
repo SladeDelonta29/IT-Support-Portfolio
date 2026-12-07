@@ -66,7 +66,9 @@ The scan status icon changed from a warning to a green check, confirming the sch
 
 ![Scheduled full scan moved to every day at 2:00 AM](images/04-scan-rescheduled-2am.png)
 
-**Final disposition:** Daily full scan moved outside working hours. Antivirus protection kept fully in place. Ticket resolved.
+After making the change, I followed up with Devon, and he confirmed that his device was working normally.
+
+**Final disposition:** Daily full scan moved outside working hours. Antivirus protection kept fully in place. Fix confirmed by the user. Ticket resolved.
 
 ## 6. Key Takeaway
 
