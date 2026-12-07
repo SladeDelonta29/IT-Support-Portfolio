@@ -57,11 +57,9 @@ In Active Directory, I configured Selina Voss's account (`svoss@northline.corp`)
 
 ![Group membership showing Domain Users and Operations-Staff only](images/03-group-membership.png)
 
-I then emailed Selina her temporary password and asked her to change it immediately after signing in.
+I then emailed Selina her temporary password and asked her to change it immediately after signing in. In hindsight, sending the password by email was a mistake (see Key Takeaway).
 
-*(Password and personal email address redacted from screenshot.)*
-
-![Email sending temporary password to the contractor (redacted)](images/04-password-email-redacted.png)
+![Email sending temporary password to the contractor](images/04-password-email.png)
 
 ## 5. Verification
 
@@ -85,4 +83,10 @@ It also showed the value of **time-bound access** for contractors and temporary 
 
 Requiring a password change at first logon makes sure only the user knows her final password.
 
-One improvement for the future: temporary passwords are safer when sent through a separate secure channel (such as a phone call or a password manager's secure share) rather than by email, since email can be forwarded or stored.
+### Mistake and Lesson Learned
+
+I made a mistake in how I delivered the temporary password. I first sent it to the requester, who correctly pointed out that this was not safe, because she was not the account owner. I then sent it to the contractor by email, which was also not secure. Email can be forwarded, stored, or read by someone other than the intended user, and a brand-new user cannot reliably check an inbox before they are able to sign in.
+
+Delivering a password insecurely is a security issue, because anyone who sees it could sign in as that user before they change it.
+
+Next time, I will deliver temporary passwords directly to the user through a channel other than email, so that only the user receives it. That could be a phone call to a verified number on file, an in-person handoff after confirming identity, or another secure method approved by the organization. I will also verify the user's identity before sharing the password and continue to require a password change at first logon.
