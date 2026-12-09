@@ -2,19 +2,57 @@
 
 Welcome to my IT Support Portfolio!
 
-I am an aspiring IT Support Specialist developing hands-on technical skills in Windows troubleshooting, networking, Active Directory, and technical support.
+I am an aspiring IT Support Specialist working toward a career in **Identity and Access Management (IAM)**. I am developing hands-on technical skills in Active Directory, identity and access, security, Windows troubleshooting, networking, and technical support.
 
 This portfolio showcases my experience completing simulated IT help desk tickets, investigating technical issues, identifying root causes, documenting resolutions, and verifying results.
 
-## Help Desk Troubleshooting Projects
+## Tickets by Category
+
+### 🔐 Identity and Access Management (Active Directory / IAM)
+
+| Ticket | Issue |
+|---|---|
+| [Ticket #7](Ticket-007-Contractor-Account-Provisioning/Ticket-007.md) | Contractor Account with Limited, Time-Bound Access |
+| [Ticket #10](Ticket-010-Stolen-Laptop-Disable-Computer-Account/Ticket-010.md) | Stolen Loaner Laptop — Computer Account Disabled |
+| [Ticket #5](Ticket-002-AD-Offboarding/Ticket-02.md) | Employee Account Offboarding |
+
+### 🛡️ Security
+
+| Ticket | Issue |
+|---|---|
+| [Ticket #8](Ticket-008-Workstation-Lock/Ticket-008.md) | Locking a Workstation Without Losing Work (Insider Threat Mitigation) |
+| [Ticket #10](Ticket-010-Stolen-Laptop-Disable-Computer-Account/Ticket-010.md) | Stolen Loaner Laptop — Computer Account Disabled |
+| [Ticket #9](Ticket-009-Slow-Startup-Antivirus-Scan/Ticket-009.md) | Antivirus Scan Rescheduled Without Reducing Protection |
+
+### 🌐 Networking
+
+| Ticket | Issue |
+|---|---|
+| [Ticket #1](Ticket-001-Network-Connectivity/Ticket-001.md) | Internal Application Connectivity |
+| [DHCP Troubleshooting](Ticket-001-DHCP-Troubleshooting/Ticket-001.md) | DHCP Address Assignment Failure (APIPA) |
+
+### 💻 Windows and Performance
+
+| Ticket | Issue |
+|---|---|
+| [Ticket #9](Ticket-009-Slow-Startup-Antivirus-Scan/Ticket-009.md) | Slow Morning Startup Caused by Scheduled Antivirus Scan |
+| [Ticket #6](Ticket-006-Display-Orientation/Ticket-006.md) | Screen Displaying Upside Down |
+
+### 📦 Hardware and Assets
+
+| Ticket | Issue |
+|---|---|
+| [Ticket #11](Ticket-011-Loaner-Laptop-Shipment/Ticket-011.md) | Shipping an Approved Loaner Laptop Before a Customer Visit |
+
+## All Tickets
 
 | Ticket | Issue | Category |
 |---|---|---|
-| Ticket #1 | Internal Application Connectivity | Network Troubleshooting |
+| [Ticket #1](Ticket-001-Network-Connectivity/Ticket-001.md) | Internal Application Connectivity | Network Troubleshooting |
 | Ticket #2 | Missing Emails in North Mail | Email Troubleshooting |
 | Ticket #3 | Printer Error | Hardware Troubleshooting |
 | Ticket #4 | Blurry Projector Display | Windows Troubleshooting |
-| Ticket #5 | Employee Account Offboarding | Active Directory |
+| [Ticket #5](Ticket-002-AD-Offboarding/Ticket-02.md) | Employee Account Offboarding | Active Directory |
 | [Ticket #6](Ticket-006-Display-Orientation/Ticket-006.md) | Screen Displaying Upside Down | Windows Troubleshooting |
 | [Ticket #7](Ticket-007-Contractor-Account-Provisioning/Ticket-007.md) | Contractor Account with Limited, Time-Bound Access | Active Directory / IAM |
 | [Ticket #8](Ticket-008-Workstation-Lock/Ticket-008.md) | Locking a Workstation Without Losing Work (Insider Threat Mitigation) | Sign-in & Security |
@@ -35,6 +73,7 @@ This portfolio showcases my experience completing simulated IT help desk tickets
 ## Current Professional Development
 
 - CompTIA Security+ studies
+- Microsoft Entra ID (cloud identity)
 - Windows 10/11 troubleshooting
 - Active Directory administration
 - Networking fundamentals
