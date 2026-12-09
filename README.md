@@ -20,6 +20,7 @@ This portfolio showcases my experience completing simulated IT help desk tickets
 | [Ticket #8](Ticket-008-Workstation-Lock/Ticket-008.md) | Locking a Workstation Without Losing Work (Insider Threat Mitigation) | Sign-in & Security |
 | [Ticket #9](Ticket-009-Slow-Startup-Antivirus-Scan/Ticket-009.md) | Slow Morning Startup Caused by Scheduled Antivirus Scan | Windows Troubleshooting / Performance |
 | [Ticket #10](Ticket-010-Stolen-Laptop-Disable-Computer-Account/Ticket-010.md) | Stolen Loaner Laptop — Computer Account Disabled | Active Directory / Security Incident |
+| [Ticket #11](Ticket-011-Loaner-Laptop-Shipment/Ticket-011.md) | Shipping an Approved Loaner Laptop Before a Customer Visit | Hardware / Asset Fulfillment |
 
 ## My Troubleshooting Approach
 
