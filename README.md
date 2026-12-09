@@ -38,6 +38,12 @@ This portfolio showcases my experience completing simulated IT help desk tickets
 | [Ticket #9](Ticket-009-Slow-Startup-Antivirus-Scan/Ticket-009.md) | Slow Morning Startup Caused by Scheduled Antivirus Scan |
 | [Ticket #6](Ticket-006-Display-Orientation/Ticket-006.md) | Screen Displaying Upside Down |
 
+### 🐧 Linux
+
+| Ticket | Issue |
+|---|---|
+| [Ticket #12](Ticket-012-Linux-Script-Permission-Denied/Ticket-012.md) | "Permission Denied" Running a Script on Ubuntu (File Permissions) |
+
 ### 📦 Hardware and Assets
 
 | Ticket | Issue |
@@ -59,6 +65,7 @@ This portfolio showcases my experience completing simulated IT help desk tickets
 | [Ticket #9](Ticket-009-Slow-Startup-Antivirus-Scan/Ticket-009.md) | Slow Morning Startup Caused by Scheduled Antivirus Scan | Windows Troubleshooting / Performance |
 | [Ticket #10](Ticket-010-Stolen-Laptop-Disable-Computer-Account/Ticket-010.md) | Stolen Loaner Laptop — Computer Account Disabled | Active Directory / Security Incident |
 | [Ticket #11](Ticket-011-Loaner-Laptop-Shipment/Ticket-011.md) | Shipping an Approved Loaner Laptop Before a Customer Visit | Hardware / Asset Fulfillment |
+| [Ticket #12](Ticket-012-Linux-Script-Permission-Denied/Ticket-012.md) | "Permission Denied" Running a Script on Ubuntu | Linux / File Permissions |
 
 ## My Troubleshooting Approach
 
@@ -75,6 +82,7 @@ This portfolio showcases my experience completing simulated IT help desk tickets
 - CompTIA Security+ studies
 - Microsoft Entra ID (cloud identity)
 - Windows 10/11 troubleshooting
+- Linux fundamentals (Ubuntu)
 - Active Directory administration
 - Networking fundamentals
 - Microsoft 365 support
