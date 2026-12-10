@@ -24,6 +24,7 @@ This portfolio showcases my experience completing simulated IT help desk tickets
 | [Ticket #10](Ticket-010-Stolen-Laptop-Disable-Computer-Account/Ticket-010.md) | Stolen Loaner Laptop — Computer Account Disabled |
 | [Ticket #9](Ticket-009-Slow-Startup-Antivirus-Scan/Ticket-009.md) | Antivirus Scan Rescheduled Without Reducing Protection |
 | [Ticket #13](Ticket-013-Voicemail-Phishing-Email/Ticket-013.md) | Fake Voicemail Email — Credential Phishing Attempt |
+| [Ticket #14](Ticket-014-Trojan-Detected-Invoice-Attachment/Ticket-014.md) | Trojan Detected from a Supplier Invoice Attachment |
 
 ### 🌐 Networking
 
@@ -68,6 +69,7 @@ This portfolio showcases my experience completing simulated IT help desk tickets
 | [Ticket #11](Ticket-011-Loaner-Laptop-Shipment/Ticket-011.md) | Shipping an Approved Loaner Laptop Before a Customer Visit | Hardware / Asset Fulfillment |
 | [Ticket #12](Ticket-012-Linux-Script-Permission-Denied/Ticket-012.md) | "Permission Denied" Running a Script on Ubuntu | Linux / File Permissions |
 | [Ticket #13](Ticket-013-Voicemail-Phishing-Email/Ticket-013.md) | Fake Voicemail Email — Credential Phishing Attempt | Security / Phishing |
+| [Ticket #14](Ticket-014-Trojan-Detected-Invoice-Attachment/Ticket-014.md) | Trojan Detected from a Supplier Invoice Attachment | Security / Malware |
 
 ## My Troubleshooting Approach
 
