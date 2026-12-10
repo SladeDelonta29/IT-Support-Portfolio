@@ -32,6 +32,10 @@ In **Printer properties › Ports**, the printer was assigned to a **Standard TC
 
 ![Printer properties showing the Standard TCP/IP port](images/03-printer-ports.png)
 
+To find the replacement printer's correct address, I checked the **Northline IT device label** on the PrintStation C33 in the Receiving office. It listed the printer's address as **192.0.2.44**, not the **.46** address Zoe's computer was using.
+
+![Printer device label showing the new IP address, 192.0.2.44](images/04-printer-device-label.png)
+
 ## 3. Root Cause
 
 Zoe's computer was still sending print jobs to the **old printer's IP address (192.0.2.46)**. The replacement printer is on a **different IP address (192.0.2.44)**.
@@ -48,7 +52,7 @@ The other port settings stayed the same:
 - **Port number:** 9100 (the standard port for raw network printing)
 - **SNMP Status Enabled:** On (lets Windows check the printer's online status)
 
-![Updating the port to the new printer's IP address, 192.0.2.44](images/04-configure-port-ip.png)
+![Updating the port to the new printer's IP address, 192.0.2.44](images/05-configure-port-ip.png)
 
 ## 5. Verification
 
@@ -56,11 +60,11 @@ After the change, the printer status changed from **Offline** to **Ready**, usin
 
 I printed a **Windows test page**, which printed successfully. This confirmed the printer was installed, the port was reachable, and the driver was working. The print queue was clear.
 
-![Printer Ready, with the test page printed successfully](images/05-ready-test-page-printed.png)
+![Printer Ready, with the test page printed successfully](images/06-ready-test-page-printed.png)
 
 I then asked Zoe to print one of her own documents. She confirmed it printed successfully.
 
-![User confirming she can print again](images/06-user-confirmation.png)
+![User confirming she can print again](images/07-user-confirmation.png)
 
 **Final disposition:** Printer port updated to the replacement printer's IP address. Test page and user print confirmed. Ticket resolved.
 
@@ -71,5 +75,7 @@ The ticket description gave me most of the answer before I touched the computer.
 Network printers are reached by **IP address**. When a printer is replaced or its address changes, any computer still pointing at the old address will show it as Offline, even though the printer is working fine.
 
 Testing in two steps gave me confidence in the fix: a **Windows test page** proved the connection from the computer to the printer, and **the user printing her own document** proved her normal workflow was working again.
+
+**Security observation:** The printer's device label also displayed the **admin username and password** for the printer's management page, which is reachable from any workstation on the corporate network. Anyone walking past could use them to change the printer's settings. Admin credentials shouldn't be printed on a device; they belong in a secured password vault, and this would be worth reporting so the password can be changed.
 
 **Follow-up consideration:** Assigning printers a **static IP or DHCP reservation**, and deploying printers centrally (for example, through Group Policy or a print server), helps prevent this issue the next time a printer is replaced.
