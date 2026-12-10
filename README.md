@@ -13,6 +13,7 @@ This portfolio showcases my experience completing simulated IT help desk tickets
 | Ticket | Issue |
 |---|---|
 | [Ticket #7](Ticket-007-Contractor-Account-Provisioning/Ticket-007.md) | Contractor Account with Limited, Time-Bound Access |
+| [Ticket #15](Ticket-015-M365-New-User-Licenses-Groups-MFA/Ticket-015.md) | New Microsoft 365 User — Licenses, Groups, and MFA Setup |
 | [Ticket #10](Ticket-010-Stolen-Laptop-Disable-Computer-Account/Ticket-010.md) | Stolen Loaner Laptop — Computer Account Disabled |
 | [Ticket #5](Ticket-002-AD-Offboarding/Ticket-02.md) | Employee Account Offboarding |
 
@@ -70,6 +71,7 @@ This portfolio showcases my experience completing simulated IT help desk tickets
 | [Ticket #12](Ticket-012-Linux-Script-Permission-Denied/Ticket-012.md) | "Permission Denied" Running a Script on Ubuntu | Linux / File Permissions |
 | [Ticket #13](Ticket-013-Voicemail-Phishing-Email/Ticket-013.md) | Fake Voicemail Email — Credential Phishing Attempt | Security / Phishing |
 | [Ticket #14](Ticket-014-Trojan-Detected-Invoice-Attachment/Ticket-014.md) | Trojan Detected from a Supplier Invoice Attachment | Security / Malware |
+| [Ticket #15](Ticket-015-M365-New-User-Licenses-Groups-MFA/Ticket-015.md) | New Microsoft 365 User — Licenses, Groups, and MFA Setup | Microsoft 365 / IAM |
 
 ## My Troubleshooting Approach
 
