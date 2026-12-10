@@ -78,6 +78,7 @@ This portfolio showcases my experience completing simulated IT help desk tickets
 | [Ticket #16](Ticket-016-Printer-Offline-Wrong-Port-IP/Ticket-016.md) | Printer Offline After Replacement — Port Pointing to Old IP | Hardware / Printing |
 | [Ticket #17](Ticket-017-VPN-Wrong-Gateway/Ticket-017.md) | VPN Dropping and Internal Resources Unreachable — Wrong Gateway | Network / VPN |
 | [Ticket #18](Ticket-018-Internal-DNS-Resolution-Failure/Ticket-018.md) | Internal Websites Fail with NXDOMAIN — Stale DNS Cache | Network / DNS |
+| [Ticket #19](Ticket-019-NorthMail-Frozen/Ticket-019.md) | Email Client Frozen During Month-End Close | Software / Email |
 
 ## My Troubleshooting Approach
 
