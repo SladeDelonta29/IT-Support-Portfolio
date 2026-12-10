@@ -34,6 +34,7 @@ This portfolio showcases my experience completing simulated IT help desk tickets
 | [Ticket #1](Ticket-001-Network-Connectivity/Ticket-001.md) | Internal Application Connectivity |
 | [DHCP Troubleshooting](Ticket-001-DHCP-Troubleshooting/Ticket-001.md) | DHCP Address Assignment Failure (APIPA) |
 | [Ticket #17](Ticket-017-VPN-Wrong-Gateway/Ticket-017.md) | VPN Dropping and Internal Resources Unreachable — Wrong Gateway |
+| [Ticket #18](Ticket-018-Internal-DNS-Resolution-Failure/Ticket-018.md) | Internal Websites Fail with NXDOMAIN — Stale DNS Cache |
 
 ### 💻 Windows and Performance
 
@@ -76,6 +77,7 @@ This portfolio showcases my experience completing simulated IT help desk tickets
 | [Ticket #15](Ticket-015-M365-New-User-Licenses-Groups-MFA/Ticket-015.md) | New Microsoft 365 User — Licenses, Groups, and MFA Setup | Microsoft 365 / IAM |
 | [Ticket #16](Ticket-016-Printer-Offline-Wrong-Port-IP/Ticket-016.md) | Printer Offline After Replacement — Port Pointing to Old IP | Hardware / Printing |
 | [Ticket #17](Ticket-017-VPN-Wrong-Gateway/Ticket-017.md) | VPN Dropping and Internal Resources Unreachable — Wrong Gateway | Network / VPN |
+| [Ticket #18](Ticket-018-Internal-DNS-Resolution-Failure/Ticket-018.md) | Internal Websites Fail with NXDOMAIN — Stale DNS Cache | Network / DNS |
 
 ## My Troubleshooting Approach
 
