@@ -42,6 +42,7 @@ This portfolio showcases my experience completing simulated IT help desk tickets
 |---|---|
 | [Ticket #9](Ticket-009-Slow-Startup-Antivirus-Scan/Ticket-009.md) | Slow Morning Startup Caused by Scheduled Antivirus Scan |
 | [Ticket #6](Ticket-006-Display-Orientation/Ticket-006.md) | Screen Displaying Upside Down |
+| [Ticket #19](Ticket-019-NorthMail-Frozen/Ticket-019.md) | Email Client Frozen During Month-End Close |
 
 ### 🐧 Linux
 
