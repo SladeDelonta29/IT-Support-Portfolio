@@ -46,11 +46,15 @@ I then reviewed the **Gateways** page in Northline Secure Access. Each site gate
 | **Distribution Center** | 10.30.40.0/24, 10.30.50.0/24 | Warehouse systems, inventory database |
 | **Core Datacenter** | 10.10.10.0/24 | Domain controllers, backup, infrastructure management |
 
-The resource Henry needed (**10.20.20.40**) is in the **10.20.20.0/24** network, which is only served by the **Austin HQ** gateway. He was connected to a gateway that didn't serve that network, and the VPN client showed an error indicating he needed to switch gateways to reach those resources.
+The resource Henry needed (**10.20.20.40**) is in the **10.20.20.0/24** network, which is only served by the **Austin HQ** gateway.
+
+On the **Connection** page, Henry's selected gateway was **Distribution Center (San Marcos, TX)**, which only routes **10.30.40.0/24** and **10.30.50.0/24** (warehouse systems, the inventory database, and project file servers). The client showed **"Reconnecting… The tunnel to Distribution Center closed,"** with auto-connect bringing it back, which matched the drop-and-reconnect loop Henry described. The client also advised picking a different site under Gateways if the needed resource isn't on one of these networks.
+
+![VPN connected to the Distribution Center gateway, which doesn't route the needed network](images/03-wrong-gateway-distribution-center.png)
 
 ## 3. Root Cause
 
-Henry's VPN was connected to the **wrong site gateway**. Because that gateway doesn't provide access to the 10.20.20.0/24 network, his traffic to the company drives and internal portal had no route, and the connection kept failing and reconnecting.
+Henry's VPN was connected to the **wrong site gateway**: Distribution Center instead of Austin HQ. Because the Distribution Center gateway doesn't provide access to the 10.20.20.0/24 network, his traffic to the company drives and internal portal had no route, and the connection kept failing and reconnecting.
 
 His regular internet traffic didn't depend on the VPN gateway, which is why it kept working.
 
@@ -70,7 +74,7 @@ This time it returned **4 replies with 0% packet loss** (about 3–4 ms response
 
 I asked Henry to check his access. He confirmed that the **company drives opened, the internal portal loaded, and the VPN stayed connected** the whole time.
 
-![Austin HQ gateway connected, ping successful, and user confirmation](images/03-gateway-ping-confirmation.png)
+![Austin HQ gateway connected, ping successful, and user confirmation](images/04-gateway-ping-confirmation.png)
 
 **Final disposition:** VPN switched to the correct site gateway. Internal access confirmed by ping and by the user. Ticket resolved.
 
