@@ -51,6 +51,7 @@ This portfolio showcases my experience completing simulated IT help desk tickets
 
 | Ticket | Issue |
 |---|---|
+| [Ticket #16](Ticket-016-Printer-Offline-Wrong-Port-IP/Ticket-016.md) | Printer Offline After Replacement — Port Pointing to Old IP |
 | [Ticket #11](Ticket-011-Loaner-Laptop-Shipment/Ticket-011.md) | Shipping an Approved Loaner Laptop Before a Customer Visit |
 
 ## All Tickets
@@ -72,6 +73,7 @@ This portfolio showcases my experience completing simulated IT help desk tickets
 | [Ticket #13](Ticket-013-Voicemail-Phishing-Email/Ticket-013.md) | Fake Voicemail Email — Credential Phishing Attempt | Security / Phishing |
 | [Ticket #14](Ticket-014-Trojan-Detected-Invoice-Attachment/Ticket-014.md) | Trojan Detected from a Supplier Invoice Attachment | Security / Malware |
 | [Ticket #15](Ticket-015-M365-New-User-Licenses-Groups-MFA/Ticket-015.md) | New Microsoft 365 User — Licenses, Groups, and MFA Setup | Microsoft 365 / IAM |
+| [Ticket #16](Ticket-016-Printer-Offline-Wrong-Port-IP/Ticket-016.md) | Printer Offline After Replacement — Port Pointing to Old IP | Hardware / Printing |
 
 ## My Troubleshooting Approach
 
