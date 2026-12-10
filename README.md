@@ -33,6 +33,7 @@ This portfolio showcases my experience completing simulated IT help desk tickets
 |---|---|
 | [Ticket #1](Ticket-001-Network-Connectivity/Ticket-001.md) | Internal Application Connectivity |
 | [DHCP Troubleshooting](Ticket-001-DHCP-Troubleshooting/Ticket-001.md) | DHCP Address Assignment Failure (APIPA) |
+| [Ticket #17](Ticket-017-VPN-Wrong-Gateway/Ticket-017.md) | VPN Dropping and Internal Resources Unreachable — Wrong Gateway |
 
 ### 💻 Windows and Performance
 
@@ -74,6 +75,7 @@ This portfolio showcases my experience completing simulated IT help desk tickets
 | [Ticket #14](Ticket-014-Trojan-Detected-Invoice-Attachment/Ticket-014.md) | Trojan Detected from a Supplier Invoice Attachment | Security / Malware |
 | [Ticket #15](Ticket-015-M365-New-User-Licenses-Groups-MFA/Ticket-015.md) | New Microsoft 365 User — Licenses, Groups, and MFA Setup | Microsoft 365 / IAM |
 | [Ticket #16](Ticket-016-Printer-Offline-Wrong-Port-IP/Ticket-016.md) | Printer Offline After Replacement — Port Pointing to Old IP | Hardware / Printing |
+| [Ticket #17](Ticket-017-VPN-Wrong-Gateway/Ticket-017.md) | VPN Dropping and Internal Resources Unreachable — Wrong Gateway | Network / VPN |
 
 ## My Troubleshooting Approach
 
