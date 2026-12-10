@@ -69,7 +69,11 @@ The admin center confirmed: **"Ivy Santos was added to Northline,"** with both l
 
 ![User confirming the account is ready](images/07-user-confirmation.png)
 
-**Final disposition:** Microsoft 365 account provisioned with approved licenses and groups, required password change at first sign-in, and MFA set up with Microsoft Authenticator. Ticket resolved.
+As requested, I then emailed Elena to let her know that Ivy's account was ready for use.
+
+![Email notifying the requester that the account is ready](images/08-requester-notified.png)
+
+**Final disposition:** Microsoft 365 account provisioned with approved licenses and groups, required password change at first sign-in, and MFA set up with Microsoft Authenticator. User and requester both notified. Ticket resolved.
 
 ## 6. Key Takeaway
 
